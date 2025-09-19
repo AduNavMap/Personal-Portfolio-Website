@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Project Showcase</title>
+   <link rel="stylesheet" href="CSS/main.css" />
+    <link rel="stylesheet" href="CSS/project.css" />
+    <link rel="stylesheet" href="CSS/dropdown.css" />
+    <link rel="stylesheet" href="CSS/footer.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <style></style>
+  </head>
+  <body>
+<div class="bar-header">
+      <div class="title">
+        <h2>
+          <a href="index.html" title="Home">
+            <i class="fas fa-home" aria-hidden="true"></i>
+            <span class="sr-only">Home</span>
+          </a>
+        </h2>
+      </div>
+      <div>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="navigation" id="nav-menu">
+          <a href="aboutme.html" class="navigation-link">About Me</a>
+          <a href="skills.html" class="navigation-link">Skills</a>
+          <div class="dropdown">
+            <button class="dropdown-btn">Achievements</button>
+            <div class="dropdown-content">
+              <a href="projects.html">Projects</a>
+              <a href="awards.html">Academic Record</a>
+              <a href="experiences.html">Experiences</a>
+              <a href="gallery.html">Gallery</a>
+            </div>
+          </div>
+          <a href="resume.html" class="navigation-link">Resume</a>
+        </nav>
+      </div>
+    </div>
+    <div class="project-container">
+
+      <div class="image-slider">
+        <img src="photos/image1.jpg" class="active" alt="Project Image 1" />
+        <img src="photos/image2.jpg" alt="Project Image 2" />
+        <img src="photos/image3.jpg" alt="Project Image 3" />
+
+        <button class="btn left" onclick="prevImage()">&#10094;</button>
+        <button class="btn right" onclick="nextImage()">&#10095;</button>
+      </div>
+
+
+      <div class="project-info">
+        <h2>2.5D Campus Navigation Website in Adamson University</h2>
+        <p>
+          This project was developed during my 12th grade. It is a 2.5D
+          web-based campus navigation system for Adamson University, designed to
+          improve wayfinding and accessibility for students. The platform
+          integrates modern web technologies for responsive performance across
+          devices.
+        </p>
+       <a href="https://adunavmap.github.io/Final-AduNavMap-/?fbclid=IwY2xjawMzvPZleHRuA2FlbQIxMABicmlkETFNZFJERFBzYTFqa1JzTUpLAR6CtdNGN23Z7XtwdaqzzdBdjqwJvsC1OW8RHkccXn5hMAG5XW-TcTR271Uj1Q_aem_loL2cP7WM5p1Ov8v8OnmdQ" target="_blank" rel="noopener">View Project</a>
+    </div>
+
+    <script>
+      let currentIndex = 0;
+      const images = document.querySelectorAll(".image-slider img");
+
+      function showImage(index) {
+        images.forEach((img, i) => {
+          img.classList.remove("active");
+          if (i === index) img.classList.add("active");
+        });
+      }
+
+      function nextImage() {
+        currentIndex = (currentIndex + 1) % images.length;
+        showImage(currentIndex);
+      }
+
+      function prevImage() {
+        currentIndex = (currentIndex - 1 + images.length) % images.length;
+        showImage(currentIndex);
+      }
+
+      
+      document.addEventListener('DOMContentLoaded', function () {
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.getElementById('nav-menu');
+  if (hamburger && navMenu) {
+    hamburger.addEventListener('click', function () {
+      navMenu.classList.toggle('open');
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+    });
+  }
+});
+
+    </script>
+        
+  </body>
+</html>

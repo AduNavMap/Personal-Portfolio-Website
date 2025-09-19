@@ -1,0 +1,97 @@
+body {
+  color: #fff;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  margin-top: 200px;
+}
+
+.interests-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 50px;
+  margin-bottom: 80px;
+}
+
+.interest-card {
+  background: #222;
+  border-radius: 10px;
+  padding: 18px 20px;
+  display: flex;
+  align-items: center;
+  font-size: 1.1rem;
+  gap: 12px;
+  font-weight: 500;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+.interest-card i {
+  font-size: 1.5rem;
+}
+.skills-section {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 24px;
+  background-color: #1a1818;
+  border-radius: 50px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.18);
+}
+
+.skills-section h2 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  margin-top: 32px;
+  margin-bottom: 16px;
+}
+
+.divider {
+  display: inline-block;
+  width: 70px;
+  height: 2px;
+  background: #888;
+  margin-left: 10px;
+  vertical-align: middle;
+}
+
+.skills-list {
+  margin-top: 24px;
+}
+
+.skill-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 18px;
+  gap: 15px;
+}
+
+.skill-row span {
+  min-width: 150px;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.skill-bar {
+  flex: 1;
+  background: #222;
+  border-radius: 8px;
+  height: 14px;
+  margin: 0 10px;
+  overflow: hidden;
+  position: relative;
+}
+
+.skill-level {
+  height: 100%;
+  background: #2ec4fa;
+  border-radius: 8px;
+  width: 0;
+  transition: width 1.2s cubic-bezier(0.77, 0, 0.18, 1);
+}
+.skill-percent {
+  min-width: 40px;
+  text-align: right;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #fff;
+}

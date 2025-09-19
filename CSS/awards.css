@@ -1,0 +1,51 @@
+body {
+  background: linear-gradient(135deg, #0a0a0a 0%, #111827 100%);
+  color: #fff;
+  font-family: "Inter", Arial, sans-serif;
+  margin: 0;
+  padding: 40px 0;
+  margin-top: 100px;
+  min-height: 100vh;
+  overflow-y: hidden;
+}
+.academic-table-container {
+  background: #23232a;
+  border-radius: 16px;
+  max-width: 900px;
+  margin: 40px auto;
+  box-shadow: 0 4px 24px 0 rgba(0, 0, 0, 0.12);
+  padding: 32px;
+}
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0 auto;
+}
+th,
+td {
+  padding: 16px 20px;
+  border-bottom: 1px solid #30303a;
+  text-align: left;
+}
+th {
+  background: #17171c;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+tr:last-child td {
+  border-bottom: none;
+}
+tr:hover td {
+  background: #1c1c22;
+  transition: background 0.2s;
+}
+caption {
+  caption-side: top;
+  font-size: 1.3rem;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #fff;
+  letter-spacing: 1px;
+}

@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Me</title>
+    <link rel="stylesheet" href="CSS/main.css" />
+    <link rel="stylesheet" href="CSS/contactme.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="CSS/footer.css" />
+    <link rel="stylesheet" href="CSS/dropdown.css" />
+  </head>
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0a 0%, #111827 100%);
+      font-family: Arial, sans-serif;
+    }
+    .contact {
+      background-color: #b8002f;
+    }
+  </style>
+  <body>
+    <div class="bar-header">
+      <div class="title">
+        <h2>
+          <a href="index.html" title="Home">
+            <i class="fas fa-home" aria-hidden="true"></i>
+            <span class="sr-only">Home</span>
+          </a>
+        </h2>
+      </div>
+      <div>
+        <button
+          class="hamburger"
+          aria-label="Open menu"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="navigation" id="nav-menu">
+          <a href="aboutme.html" class="navigation-link">About Me</a>
+          <a href="skills.html" class="navigation-link">Skills</a>
+          <div class="dropdown">
+            <button class="dropdown-btn">Achievements</button>
+            <div class="dropdown-content">
+              <a href="projects.html">Projects</a>
+              <a href="awards.html">Academic Record</a>
+              <a href="experiences.html">Experiences</a>
+              <a href="gallery.html">Gallery</a>
+            </div>
+          </div>
+          <a href="resume.html" class="navigation-link">Resume</a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="contact-section">
+      <div class="contact-left">
+        <h2><span class="highlight">Link with me</span></h2>
+        <p>
+          Contact Me through the form below or via social media. I'm always open
+          to discussing new projects, creative ideas, or opportunities to be
+          part of your visions.
+        </p>
+        <div class="contact-social">
+          <a
+            href="https://www.facebook.com/hans.estrera.7/"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="https://www.instagram.com/gabexxn/" aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+      <form
+        class="contact-form"
+        action="https://formsubmit.co/gabeestrera@gmail.com"
+        method="POST"
+      >
+        <input type="text" name="name" placeholder="Name" required />
+        <input type="email" name="email" placeholder="Email" required />
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </section>
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-social">
+          <a
+            href="https://www.facebook.com/hans.estrera.7/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/gabexxn/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="contactme.html" aria-label="Email"
+            ><i class="fas fa-phone"></i
+          ></a>
+        </div>
+        <div class="footer-text">
+          &copy; 2025 Hans Estrera. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>

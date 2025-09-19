@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page</title>
+    <link rel="stylesheet" href="CSS/main.css" />
+    <link rel="stylesheet" href="CSS/Homepage.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link
+      href="https://fonts.googleapis.com/icon?family=Material+Icons"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="CSS/dropdown.css" />
+  </head>
+  <style>
+    body {
+      background: linear-gradient(135deg, #0a0a0a 0%, #111827 100%);
+    }
+    html {
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="bar-header">
+      <div class="title">
+        <h2>
+          <a href="index.html" title="Home">
+            <i class="fas fa-home" aria-hidden="true"></i>
+            <span class="sr-only">Home</span>
+          </a>
+        </h2>
+      </div>
+      <div>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="navigation" id="nav-menu">
+          <a href="aboutme.html" class="navigation-link">About Me</a>
+          <a href="skills.html" class="navigation-link">Skills</a>
+          <div class="dropdown">
+            <button class="dropdown-btn">Achievements</button>
+            <div class="dropdown-content">
+              <a href="projects.html">Projects</a>
+              <a href="awards.html">Academic Record</a>
+              <a href="experiences.html">Experiences</a>
+              <a href="gallery.html">Gallery</a>
+            </div>
+          </div>
+          <a href="resume.html" class="navigation-link">Resume</a>
+        </nav>
+      </div>
+    </div>
+
+    <div class="aboutme-container">
+      <img
+        src="photos/profile.jpg"
+        alt="Profile Picture"
+        class="profile-picture"
+      />
+      <div class="aboutmeparagraph">
+        <h2>Hello, I'm <span class="highlight">Hans Estrera</span></h2>
+        <div class="subtitle typing-effect">Aspiring Cloud Engineer</div>
+        <p>
+          I'm Hans Bendek Gabe I. Estrera, 18 years old, born on January 13,
+          2007. I graduated Senior Highschool from Adamson University with a
+          strand in STEM-technology in the academic year 2024-2025. Currently
+          studying Computer Science at Pamantasan ng Lungsod ng Maynila.
+        </p>
+        <a href="contactme.html" class="contact-btn">Contact Me!</a>
+        <div class="contact-info">Hansestrera@gmail.com</div>
+        <div class="social-icons">
+          <a href="https://www.facebook.com/hans.estrera.7/" title="Facebook"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a href="https://www.instagram.com/gabexxn/" title="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+        </div>
+      </div>
+    </div>
+    <script>
+      const text = "Aspiring Cloud Engineer";
+      const el = document.querySelector(".typing-effect");
+      let i = 0;
+
+      function type() {
+        if (i <= text.length) {
+          el.textContent = text.slice(0, i);
+          i++;
+          setTimeout(type, 80);
+        }
+      }
+      type();
+
+      document.addEventListener('DOMContentLoaded', function () {
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.getElementById('nav-menu');
+  if (hamburger && navMenu) {
+    hamburger.addEventListener('click', function () {
+      navMenu.classList.toggle('open');
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+    });
+  }
+});
+    </script>
+  </body>
+</html>

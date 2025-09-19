@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Skills</title>
+    <link rel="stylesheet" href="CSS/main.css" />
+    <link rel="stylesheet" href="CSS/skills.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
+    />
+    <link rel="stylesheet" href="CSS/dropdown.css" />
+    <link rel="stylesheet" href="CSS/footer.css" />
+    <script src="JS/skills.js"></script>
+  </head>
+  <style>
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      border: 0;
+    }
+    .skillsbg {
+      background-color: #b8002f;
+    }
+  </style>
+  <body>
+<div class="bar-header">
+      <div class="title">
+        <h2>
+          <a href="index.html" title="Home">
+            <i class="fas fa-home" aria-hidden="true"></i>
+            <span class="sr-only">Home</span>
+          </a>
+        </h2>
+      </div>
+      <div>
+        <button class="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="nav-menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+        <nav class="navigation" id="nav-menu">
+          <a href="aboutme.html" class="navigation-link">About Me</a>
+          <a href="skills.html" class="navigation-link">Skills</a>
+          <div class="dropdown">
+            <button class="dropdown-btn">Achievements</button>
+            <div class="dropdown-content">
+              <a href="projects.html">Projects</a>
+              <a href="awards.html">Academic Record</a>
+              <a href="experiences.html">Experiences</a>
+              <a href="gallery.html">Gallery</a>
+            </div>
+          </div>
+          <a href="resume.html" class="navigation-link">Resume</a>
+        </nav>
+      </div>
+    </div>
+
+    <section class="skills-section">
+  <h2>INTERESTS <span class="divider"></span></h2>
+  <div class="interests-grid">
+    <div class="interest-card"><i class="fas fa-film"></i> Movies</div>
+    <div class="interest-card"><i class="fas fa-wifi"></i> Browsing Internet</div>
+    <div class="interest-card"><i class="fas fa-gamepad"></i> Online Games</div>
+    <div class="interest-card"><i class="fas fa-music"></i> Music</div>
+    <div class="interest-card"><i class="fas fa-basketball-ball"></i> Basketball</div>
+    <div class="interest-card"><i class="fas fa-podcast"></i> Podcast</div>
+    <div class="interest-card"><i class="fas fa-camera"></i> Photography</div>
+    <div class="interest-card"><i class="fas fa-video"></i> Videography</div>
+    <div class="interest-card"><i class="fab fa-discord"></i> Discord</div>
+    <div class="interest-card"><i class="fas fa-car"></i> Cars</div>
+    <div class="interest-card"><i class="fas fa-guitar"></i> Instruments</div>
+    <div class="interest-card"><i class="fas fa-plane"></i> Travel</div>
+  </div>
+</section>
+
+
+      <div class="skills-section">
+        <h2>SKILLS <span class="divider"></span></h2>
+        <div class="skills-list">
+          <div class="skill-row">
+            <span>HTML</span>
+            <div class="skill-bar">
+              <div class="skill-level" data-percent="65"></div>
+            </div>
+            <span class="skill-percent">65%</span>
+          </div>
+          <div class="skill-row">
+            <span>CSS</span>
+            <div class="skill-bar">
+              <div class="skill-level" data-percent="62"></div>
+            </div>
+            <span class="skill-percent">62%</span>
+          </div>
+          <div class="skill-row">
+            <span>JAVASCRIPT</span>
+            <div class="skill-bar">
+              <div class="skill-level" data-percent="30"></div>
+            </div>
+            <span class="skill-percent">30%</span>
+          </div>
+          <div class="skill-row">
+            <span>C#</span>
+            <div class="skill-bar">
+              <div class="skill-level" data-percent="50"></div>
+            </div>
+            <span class="skill-percent">50%</span>
+          </div>
+          <div class="skill-row">
+            <span>VIDEO EDITING</span>
+            <div class="skill-bar">
+              <div class="skill-level" data-percent="60"></div>
+            </div>
+            <span class="skill-percent">60%</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="footer-content">
+        <div class="footer-social">
+          <a
+            href="https://www.facebook.com/hans.estrera.7/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Facebook"
+            ><i class="fab fa-facebook"></i
+          ></a>
+          <a
+            href="https://www.instagram.com/gabexxn/"
+            target="_blank"
+            rel="noopener"
+            aria-label="Instagram"
+            ><i class="fab fa-instagram"></i
+          ></a>
+          <a href="contactme.html" aria-label="Email"
+            ><i class="fas fa-phone"></i
+          ></a>
+        </div>
+        <div class="footer-text">
+          &copy; 2025 Hans Estrera. All rights reserved.
+        </div>
+      </div>
+    </footer>
+    <script>
+      
+      document.addEventListener('DOMContentLoaded', function () {
+  const hamburger = document.querySelector('.hamburger');
+  const navMenu = document.getElementById('nav-menu');
+  if (hamburger && navMenu) {
+    hamburger.addEventListener('click', function () {
+      navMenu.classList.toggle('open');
+      const expanded = hamburger.getAttribute('aria-expanded') === 'true';
+      hamburger.setAttribute('aria-expanded', !expanded);
+    });
+  }
+});
+    </script>
+  </body>
+</html>

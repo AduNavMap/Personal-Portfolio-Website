@@ -1,0 +1,170 @@
+.aboutme-container {
+  display: flex;
+  justify-content: flex-start;
+  gap: 60px;
+  margin-top: 60px;
+  margin-left: 100px;
+  padding: 40px 0;
+}
+
+.profile-picture {
+  width: 480px;
+  height: 480px;
+  object-fit: cover;
+  border: 6px solid #b8002f;
+  border-radius: 50%;
+  box-shadow: 0 4px 24px rgba(184, 0, 47, 0.12);
+  margin-left: 0;
+  margin-right: 400px;
+  margin-top: 100px;
+}
+
+.aboutmeparagraph {
+  max-width: 720px;
+  font-size: 1.5rem;
+  margin-left: -100px;
+  background: none;
+  color: #ffffff;
+  padding: 0;
+  line-height: 1.7;
+  box-shadow: none;
+}
+
+.aboutmeparagraph h2 {
+  margin-top: 100px;
+  font-size: 2.2rem;
+  font-weight: bold;
+  color: #ffffff;
+  margin-bottom: 0.5em;
+}
+
+.aboutmeparagraph .highlight {
+  color: #b8002f;
+  font-weight: bold;
+}
+
+.aboutmeparagraph .subtitle {
+  font-size: 1.5rem;
+  color: #b8002f;
+  font-weight: 500;
+  margin-bottom: 1em;
+}
+
+.contact-btn {
+  display: inline-block;
+  width: 100px;
+  background: #b8002f;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  padding: 12px 32px;
+  font-size: 1rem;
+  font-weight: bold;
+  margin-top: 24px;
+  margin-bottom: 18px;
+  text-decoration: none;
+  transition: background 0.2s;
+}
+
+.contact-btn:hover {
+  background: #a00028;
+}
+.contact-btn:hover {
+  background: #a00028;
+  background-color: #b8002f;
+  transform: scale(1.1);
+  text-decoration: none;
+  z-index: 14;
+}
+
+.contact-info {
+  font-size: 1rem;
+  color: #ffffff;
+  margin-bottom: 18px;
+}
+
+.social-icons {
+  margin-top: 8px;
+}
+
+.social-icons a {
+  display: inline-block;
+  margin-right: 12px;
+  color: #b8002f;
+  font-size: 2rem;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.social-icons a:hover {
+  color: #111827;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  border: 0;
+}
+
+.typing-effect {
+  color: #b8002f;
+  font-size: 2rem;
+  font-weight: bold;
+  border-right: 2px solid #b8002f;
+  white-space: nowrap;
+  overflow: hidden;
+  width: fit-content;
+  animation: blink-cursor 0.7s steps(1) infinite;
+}
+
+@keyframes blink-cursor {
+  0%,
+  100% {
+    border-color: #b8002f;
+  }
+  50% {
+    border-color: transparent;
+  }
+}
+@media (max-width: 600px) {
+  .aboutme-container {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    margin-left: 0;
+    gap: 30px;
+  }
+
+  .profile-picture {
+    width: 320px;
+    height: 320px;
+    margin: 0;
+  }
+
+  .aboutmeparagraph {
+    max-width: 90%;
+    margin: 0;
+    font-size: 1.2rem;
+  }
+
+  .aboutmeparagraph h2 {
+    font-size: 1.8rem;
+    margin-top: 40px;
+  }
+
+  .aboutmeparagraph .subtitle {
+    font-size: 1.5rem;
+    color: #b8002f;
+    font-weight: 500;
+    margin-bottom: 1em;
+    text-align: center;
+    margin-left: auto;
+    margin-right: auto;
+    display: block; /* or use width: fit-content; if you want it to shrink to content */
+  }
+}
